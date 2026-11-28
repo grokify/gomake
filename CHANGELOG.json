@@ -1,0 +1,25 @@
+{
+  "irVersion": "1.0",
+  "project": "gomake",
+  "repository": "https://github.com/grokify/gomake",
+  "versioning": "semver",
+  "commitConvention": "conventional",
+  "maintainers": ["grokify"],
+  "releases": [
+    {
+      "version": "v0.1.0",
+      "date": "2026-11-28",
+      "highlights": [
+        {"description": "`gomake check` runs gofmt, go test, golangci-lint and govulncheck, reports every failure in one run, and ends with a summary"},
+        {"description": "Repositories add their own steps, such as regenerating JSON Schemas from Go types, in a small `cmd/gomake` of their own"}
+      ],
+      "added": [
+        {"description": "`Step`, `RunSteps` and `NewRoot`: named steps, a run that continues after failures (or stops with `--fail-fast`) and prints a summary, and a Cobra command with a subcommand per step and `check`"},
+        {"description": "Standard steps `GoFmt` (in process, with `go/format`), `GoTest`, `GolangciLint` and `GoVulnCheck`"},
+        {"description": "Schema steps `SchemaKit`, which lints JSON Schemas with schemakit, and `WriteFiles`, which writes files generated in process"},
+        {"description": "`Exec` runs an external tool with its output passed through, and says how to install a tool that is missing"},
+        {"description": "Installable `cmd/gomake` that runs the standard checks"}
+      ]
+    }
+  ]
+}
